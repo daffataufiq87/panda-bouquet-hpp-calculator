@@ -122,14 +122,14 @@ export default function AboutPage() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {/* Instagram */}
           <a
-            href="https://instagram.com"
+            href="https://www.instagram.com/pandabouquetpati?igsh=MWVqMjliNzh6ajkxOQ=="
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-xl bg-white shadow-soft p-6 border border-panda-light-pink hover:shadow-soft-lg transition-all flex flex-col items-center justify-center gap-3 group"
           >
             <Instagram className="w-8 h-8 text-panda-pink group-hover:scale-110 transition-transform" />
             <p className="font-semibold text-panda-dark">Instagram</p>
-            <p className="text-xs text-gray-500">@pandabouquet</p>
+            <p className="text-xs text-gray-500">@pandabouquetpati</p>
             <span className="text-xs text-panda-pink font-medium">Kunjungi</span>
           </a>
 
@@ -148,7 +148,7 @@ export default function AboutPage() {
 
           {/* WhatsApp */}
           <a
-            href="https://wa.me/62"
+            href="https://wa.me/628988049690"
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-xl bg-white shadow-soft p-6 border border-panda-light-pink hover:shadow-soft-lg transition-all flex flex-col items-center justify-center gap-3 group"
@@ -167,7 +167,7 @@ export default function AboutPage() {
           © 2024 Panda Bouquet. All rights reserved.
         </p>
         <p className="text-sm text-gray-500">
-          Usaha Buket Rumahan • Dibuat dengan ❤️ di Indonesia
+          Usaha Buket Rumahan • Pati - Jawa Tengah • Dibuat dengan ❤️ di Indonesia
         </p>
         <p className="text-xs text-gray-500 mt-4">
           HPP Calculator v1.0 • Dirancang untuk efisiensi bisnis Anda
