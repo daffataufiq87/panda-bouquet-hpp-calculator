@@ -1,11 +1,14 @@
-import { Instagram, Music, MessageCircle, Heart, Flower2 } from 'lucide-react'
+import { Instagram, Music, MessageCircle, Heart } from 'lucide-react'
+import PandaLogo from '../components/PandaLogo'
 
 export default function AboutPage() {
   return (
     <div className="space-y-8 fade-in">
       {/* Header */}
       <div className="text-center">
-        <Flower2 className="w-16 h-16 text-panda-pink mx-auto mb-4" />
+        <div className="flex justify-center mb-4">
+          <PandaLogo size="lg" />
+        </div>
         <h1 className="text-4xl md:text-5xl font-bold text-panda-dark mb-4">
           Panda Bouquet
         </h1>
@@ -62,7 +65,7 @@ export default function AboutPage() {
               </div>
             </div>
             <div className="flex gap-3">
-              <Flower2 className="w-5 h-5 flex-shrink-0 mt-1" />
+              <span className="text-2xl">✨</span>
               <div>
                 <h3 className="font-semibold mb-1">Desain Modern</h3>
                 <p className="text-white text-opacity-90 text-sm">

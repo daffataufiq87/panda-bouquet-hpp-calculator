@@ -6,8 +6,8 @@ import {
   Info,
   Menu,
   X,
-  Flower2
 } from 'lucide-react'
+import PandaLogo from './PandaLogo'
 
 export default function Sidebar({ currentPage, onNavigate, isOpen, onToggle }) {
   const menuItems = [
@@ -59,7 +59,7 @@ export default function Sidebar({ currentPage, onNavigate, isOpen, onToggle }) {
         {/* Header */}
         <div className="p-6 border-b border-panda-light-pink">
           <div className="flex items-center gap-3">
-            <Flower2 className="w-8 h-8 text-panda-pink" />
+            <PandaLogo size="md" />
             <div>
               <h1 className="font-bold text-lg text-panda-dark">Panda Bouquet</h1>
               <p className="text-xs text-gray-500">HPP Calculator</p>
