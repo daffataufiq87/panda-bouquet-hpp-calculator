@@ -23,7 +23,7 @@ git add .
 git commit -m "Initial commit: Panda Bouquet HPP Calculator"
 
 # Push to GitHub
-git remote add origin https://github.com/YOUR_USERNAME/panda-bouquet-hpp-calculator.git
+git remote add origin https://github.com/daffataufiq87/panda-bouquet-hpp-calculator.git
 git branch -M main
 git push -u origin main
 ```
